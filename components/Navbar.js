@@ -16,17 +16,17 @@ export default function Navbar() {
   return (
     <nav className={`navbar-container ${animate ? "fade-slide-in" : ""}`}>
       <div className="nav-container">
-        <div className="nav-logo">inkdgaf</div>
+        <div className="nav-logo">MrkoRichh</div>
 
         <div className="hamburger" onClick={() => setIsOpen(!isOpen)}>
           &#9776;
         </div>
 
         <div className={`nav-links ${isOpen ? "open" : ""}`}>
-          <Link href="/" onClick={() => setIsOpen(false)}>home</Link>
-          <Link href="/music" onClick={() => setIsOpen(false)}>music</Link>
-          <Link href="/tour" onClick={() => setIsOpen(false)}>tour</Link>
-          <Link href="/shop" onClick={() => setIsOpen(false)}>shop</Link>
+          <Link href="/" onClick={() => setIsOpen(false)}>Home</Link>
+          <Link href="/music" onClick={() => setIsOpen(false)}>Music</Link>
+          <Link href="/tour" onClick={() => setIsOpen(false)}>Tour</Link>
+          <Link href="/shop" onClick={() => setIsOpen(false)}>Shop</Link>
         </div>
       </div>
     </nav>

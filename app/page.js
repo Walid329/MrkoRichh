@@ -39,7 +39,7 @@ export default function Home() {
           className={`splash ${fadeOut ? "fade-out" : ""}`}
         >
           <img
-            src="/inkdgaf.png"
+            src="/mrkorichh.png"
             alt="Enter Site"
             className="splash-image"
           />
@@ -50,7 +50,7 @@ export default function Home() {
       {entered && (
         <div className="page-wrapper">
           <div className="posts-container">
-            <h1>all posts</h1>
+            <h1>All posts</h1>
             <div className="grid">
               {allPosts.map((post, i) => {
                 let title = post.title

@@ -12,13 +12,13 @@ export default function Footer({ visible }) {
 
   return (
     <footer className={`footer ${animate ? "fade-slide-in" : ""}`}>
-      <div>© {new Date().getFullYear()} inkdgaf</div>
+      <div>© {new Date().getFullYear()} MrkoRichh</div>
       <div className="social-links">
-        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"><FaInstagram /></a>
+        <a href="https://www.instagram.com/mrkorichh/?hl=en" target="_blank" rel="noopener noreferrer"><FaInstagram /></a>
         <a href="https://spotify.com" target="_blank" rel="noopener noreferrer"><FaSpotify /></a>
-        <a href="https://music.apple.com/us/artist/inkdgaf/1811777517" target="_blank" rel="noopener noreferrer"><FaApple /></a>
+        <a href="https://music.apple.com" target="_blank" rel="noopener noreferrer"><FaApple /></a>
         <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"><FaYoutube /></a>
-        <a href="https://soundcloud.com/user-571645570" target="_blank" rel="noopener noreferrer"><FaSoundcloud /></a>
+        <a href="https://soundcloud.com/mrko-839916604" target="_blank" rel="noopener noreferrer"><FaSoundcloud /></a>
       </div>
     </footer>
   )

@@ -4,22 +4,22 @@ import "./globals.css"
 
 
 export const metadata = {
-  title: "inkdgaf",
-  description: "music, tour dates, and shop from inkdgaf",
+  title: "MrkoRichh",
+  description: "music, tour dates, and shop from MrkoRichh",
   icons: {
     icon: "/favicon.ico", 
   },
   openGraph: {
-    title: "inkdgaf",
-    description: "music, tour dates, and shop from inkdgaf",
-    url: "https://inkdgaf.vercel.app/",
+    title: "MrkoRichh",
+    description: "music, tour dates, and shop from MrkoRichh",
+    url: "https://mrkorichh.vercel.app/",
     siteName: "inkdgaf",
     images: [
       {
         url: "/og-image.png", 
         width: 1200,
         height: 630,
-        alt: "inkdgaf",
+        alt: "mrkorichh",
       },
     ],
     locale: "en_US",
@@ -27,7 +27,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "inkdgaf",
+    title: "mrkorichh",
     description: "music, tour dates, and shop from inkdgaf",
     images: ["/og-image.png"],
   },

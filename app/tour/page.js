@@ -4,7 +4,7 @@ import Card from '../../components/Card'
 export default function Tour() {
   return (
     <div>
-      <h1>dates</h1>
+      <h1>Dates</h1>
       <div style={{
         display: 'grid',
         gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',

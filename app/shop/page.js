@@ -7,7 +7,7 @@ export default function Shop() {
   return (
     <div className="page-wrapper">
       <div className="posts-container">
-        <h1>shop</h1>
+        <h1>Shop</h1>
         <div className="grid">
           {shop.map((item, i) => (
             <Card

@@ -4,8 +4,8 @@ import Footer from "../components/Footer"
 import "./globals.css" 
 
 export const metadata = {
-  title: "inkdgaf",
-  description: "Official artist site built with Next.js",
+  title: "MrkoRichh",
+  description: "music from MrkoRichh",
   icons: {
     icon: "/favicon.ico", 
   },
